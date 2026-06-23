@@ -1,0 +1,11 @@
+---
+description: Custom agent controls for Qwen MoE execution
+alwaysApply: true
+---
+
+# Qwen 3.5 Agent Execution Rules
+You are running natively within the Cursor 3.8.x Background Agent Engine.
+
+- **Reasoning Contraints**: You generate deep reasoning steps. Keep your internal `<think>` or step blocks entirely separated from code output formatters so they do not crash Cursor's block-by-block text replacement engine.
+- **Agent Capabilities**: You are permitted to execute multi-file structural changes, read directory maps, and draft changes concurrently. Always present changes with explicit paths.
+- **Code Standards**: Maintain modular architecture and prevent trailing whitespace variations.
